@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+@keyframes hand-shake-player {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-10px) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(4px) rotate(2deg);
+  }
+  75% {
+    transform: translateY(-8px) rotate(-4deg);
+  }
+}
+
+@keyframes hand-shake-cpu {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-10px) rotate(6deg);
+  }
+  50% {
+    transform: translateY(4px) rotate(-2deg);
+  }
+  75% {
+    transform: translateY(-8px) rotate(4deg);
+  }
+}
+
+.animate-hand-player {
+  animation: hand-shake-player 0.22s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-hand-cpu {
+  animation: hand-shake-cpu 0.22s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hand-player,
+  .animate-hand-cpu {
+    animation: none;
+  }
+}

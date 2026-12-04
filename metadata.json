@@ -1,0 +1,6 @@
+{
+  "name": "Rock Paper Scissors",
+  "description": "A crisp, responsive Rock Paper Scissors game against a CPU opponent with Free Play and Best-of match modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
